@@ -6,9 +6,9 @@ organizado em dois cadernos de exercícios, cada um com um foco diferente:
 | Notebook | Tema | Tecnologias principais |
 |----------|------|------------------------|
 | [Exercicios/exercicios.ipynb](Exercicios/exercicios.ipynb) | Assistente de voz baseado em comandos | Whisper, RegEx, regras de classificação, TTS |
-| [aula-10/rnn_exercicios.ipynb](aula-10/rnn_exercicios.ipynb) | Análise de sentimentos com RNN | PyTorch (RNN/LSTM), Whisper |
+| [aula10-rnn/rnn_exercicios.ipynb](aula10-rnn/rnn_exercicios.ipynb) | Análise de sentimentos com RNN | PyTorch (RNN/LSTM), Whisper |
 
-> As pastas `aula-1` a `aula-13` contêm o material de apoio das aulas que serve de
+> As pastas `aula1-*` a `aula13-*` contêm o material de apoio das aulas que serve de
 > base para resolver os exercícios. O conteúdo completo de cada aula está detalhado
 > na seção [Material das Aulas](#material-das-aulas).
 
@@ -39,7 +39,7 @@ contínuo e síntese de voz (text-to-speech).
 
 ---
 
-## 2. [aula-10/rnn_exercicios.ipynb](aula-10/rnn_exercicios.ipynb) — Análise de Sentimentos com RNN e Whisper
+## 2. [aula10-rnn/rnn_exercicios.ipynb](aula10-rnn/rnn_exercicios.ipynb) — Análise de Sentimentos com RNN e Whisper
 
 Caderno com 7 exercícios que constroem, do zero, um pipeline de **análise de
 sentimentos** com Redes Neurais Recorrentes em **PyTorch**, culminando na integração
@@ -69,19 +69,19 @@ Transformers) e processamento de fala (Whisper, TTS).
 
 | Aula | Tema | Tecnologias principais |
 |------|------|------------------------|
-| [aula-1](aula-1/aula1.ipynb) | Introdução a PLN com spaCy | spaCy (`pt_core_news_sm`), displacy |
-| [aula-2](aula-2/aula2.ipynb) | Análise avançada de texto | spaCy (`pt_core_news_lg`), Counter |
-| [aula-3](aula-3/aula3.ipynb) | Vetorização e classificação de sentimentos | scikit-learn, pandas |
-| [aula-4](aula-4/aula_4.ipynb) | Word Embeddings com Word2Vec | gensim, matplotlib, PCA |
-| [aula-5](aula-5/aula_5.ipynb) | Embeddings avançados e álgebra vetorial | gensim, gensim.downloader, numpy |
-| [aula-6](aula-6/aula6.ipynb) | Exercícios de Word2Vec e similaridade | gensim |
-| [aula-7](aula-7/aula-7.ipynb) | Lista de exercícios de Word Embeddings | gensim |
-| [aula-8](aula-8/aula8.ipynb) | Reconhecimento de fala e comandos | sounddevice, scipy, Whisper |
-| [aula-9](aula-9/aula9.ipynb) | Assistente virtual com síntese de fala | Whisper, pyttsx3 |
-| [aula-10](aula-10/aula10.ipynb) | Redes Neurais Recorrentes (RNN) | PyTorch |
-| [aula-11](aula-11/aula11.ipynb) | Detecção de discurso de ódio com LSTM | PyTorch, scikit-learn |
-| [aula-12](aula-12/aula12.ipynb) | Discurso de ódio com Atenção (HateBR) | PyTorch, pandas, seaborn |
-| [aula-13](aula-13/aula13.ipynb) | Classificação de spam com Transformers | PyTorch, pandas, seaborn |
+| [aula1-introducao-pln-spacy](aula1-introducao-pln-spacy/aula1.ipynb) | Introdução a PLN com spaCy | spaCy (`pt_core_news_sm`), displacy |
+| [aula2-analise-avancada-spacy](aula2-analise-avancada-spacy/aula2.ipynb) | Análise avançada de texto | spaCy (`pt_core_news_lg`), Counter |
+| [aula3-vetorizacao-classificacao](aula3-vetorizacao-classificacao/aula3.ipynb) | Vetorização e classificação de sentimentos | scikit-learn, pandas |
+| [aula4-word2vec](aula4-word2vec/aula_4.ipynb) | Word Embeddings com Word2Vec | gensim, matplotlib, PCA |
+| [aula5-embeddings-avancados](aula5-embeddings-avancados/aula_5.ipynb) | Embeddings avançados e álgebra vetorial | gensim, gensim.downloader, numpy |
+| [aula6-exercicios-word2vec](aula6-exercicios-word2vec/aula6.ipynb) | Exercícios de Word2Vec e similaridade | gensim |
+| [aula7-exercicios-embeddings](aula7-exercicios-embeddings/aula-7.ipynb) | Lista de exercícios de Word Embeddings | gensim |
+| [aula8-reconhecimento-fala](aula8-reconhecimento-fala/aula8.ipynb) | Reconhecimento de fala e comandos | sounddevice, scipy, Whisper |
+| [aula9-assistente-tts](aula9-assistente-tts/aula9.ipynb) | Assistente virtual com síntese de fala | Whisper, pyttsx3 |
+| [aula10-rnn](aula10-rnn/aula10.ipynb) | Redes Neurais Recorrentes (RNN) | PyTorch |
+| [aula11-lstm-discurso-odio](aula11-lstm-discurso-odio/aula11.ipynb) | Detecção de discurso de ódio com LSTM | PyTorch, scikit-learn |
+| [aula12-atencao-hatebr](aula12-atencao-hatebr/aula12.ipynb) | Discurso de ódio com Atenção (HateBR) | PyTorch, pandas, seaborn |
+| [aula13-transformers-spam](aula13-transformers-spam/aula13.ipynb) | Classificação de spam com Transformers | PyTorch, pandas, seaborn |
 
 ### Aula 1 — Introdução a PLN com spaCy
 Fundamentos do processamento de linguagem natural usando o spaCy em português.
@@ -152,7 +152,7 @@ Pipeline completo de assistente por voz.
 
 ### Aula 10 — Redes Neurais Recorrentes (RNN)
 Introdução às RNNs para análise de sentimento. *(Base do notebook
-[rnn_exercicios.ipynb](aula-10/rnn_exercicios.ipynb).)*
+[rnn_exercicios.ipynb](aula10-rnn/rnn_exercicios.ipynb).)*
 - Tokenização, vocabulário com `<UNK>` e padding de sequências
 - Camadas `nn.Embedding`, `nn.RNN` e `nn.Linear`
 - Treinamento de classificação binária com `BCELoss` e otimizador Adam
@@ -165,14 +165,14 @@ Classificação de texto com redes recorrentes mais robustas.
 - Treinamento em GPU/CUDA com `DataLoader` e avaliação por acurácia
 
 ### Aula 12 — Discurso de Ódio com Mecanismo de Atenção (HateBR)
-Modelo com atenção treinado no dataset real [HateBR.csv](aula-12/HateBR.csv).
+Modelo com atenção treinado no dataset real [HateBR.csv](aula12-atencao-hatebr/HateBR.csv).
 - Treinamento em dataset de grande escala (~5.250 amostras)
 - Camada de atenção customizada sobre LSTM bidirecional
 - Visualização de mapas de atenção para interpretabilidade
 - Regularização com dropout e ajuste de learning rate
 
 ### Aula 13 — Classificação de Spam com Transformers e Self-Attention
-Arquitetura Transformer construída do zero, treinada em [spam.csv](aula-13/spam.csv).
+Arquitetura Transformer construída do zero, treinada em [spam.csv](aula13-transformers-spam/spam.csv).
 - Token Embedding + Position Embedding
 - Self-Attention com Query, Key e Value
 - Pooling global (média) da sequência e classificação Ham vs. Spam
@@ -188,7 +188,7 @@ Os exercícios são notebooks Jupyter. Recomenda-se um ambiente Python com Jupyt
 # Dependências do assistente de voz (Exercicios/exercicios.ipynb)
 pip install openai-whisper pyttsx3 gTTS
 
-# Dependências da análise de sentimentos (aula-10/rnn_exercicios.ipynb)
+# Dependências da análise de sentimentos (aula10-rnn/rnn_exercicios.ipynb)
 pip install torch torchvision torchaudio openai-whisper
 
 # Dependências do material das aulas (PLN clássico e redes neurais)
@@ -202,9 +202,9 @@ Em seguida, abra o notebook desejado:
 ```bash
 jupyter notebook Exercicios/exercicios.ipynb
 # ou
-jupyter notebook aula-10/rnn_exercicios.ipynb
+jupyter notebook aula10-rnn/rnn_exercicios.ipynb
 ```
 
 > **Observação:** o Whisper requer o [FFmpeg](https://ffmpeg.org/) instalado no
 > sistema para processar áudio. Os exercícios com áudio podem usar os arquivos
-> `audio.wav` presentes em `aula-8/` e `aula-9/`.
+> `audio.wav` presentes em `aula8-reconhecimento-fala/` e `aula9-assistente-tts/`.
